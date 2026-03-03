@@ -1,0 +1,12 @@
+[
+  {
+    "question": "What is the main topic of the document?",
+    "reference_answer": "The document discusses the main topic as described in the source.",
+    "reference_contexts": []
+  },
+  {
+    "question": "Summarize the key points in one sentence.",
+    "reference_answer": "Key points are summarized from the source material.",
+    "reference_contexts": []
+  }
+]
